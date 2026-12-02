@@ -1,0 +1,153 @@
+
+[
+  {
+    "id": "KYC_001",
+    "question": "How frequently must KYC be periodically updated for high-risk, medium-risk, and low-risk customers?",
+    "gold_chunk_ids": ["Master Directions - Reserve Bank of India::p11::c164"],
+    "expected_refusal": false
+  },
+  {
+    "id": "KYC_002",
+    "question": "How often must regulated entities review the risk categorisation of customer accounts?",
+    "gold_chunk_ids": ["Master Directions - Reserve Bank of India::p11::c162"],
+    "expected_refusal": false
+  },
+  {
+    "id": "KYC_003",
+    "question": "What are the monetary limits for aggregate annual credits, monthly withdrawals and transfers, and the maximum balance in a Small Account?",
+    "gold_chunk_ids": ["Master Directions - Reserve Bank of India::p9::c135"],
+    "expected_refusal": false
+  },
+  {
+    "id": "KYC_004",
+    "question": "Where must the entire data and video recordings generated during V-CIP be stored?",
+    "gold_chunk_ids": ["Master Directions - Reserve Bank of India::p9::c134"],
+    "expected_refusal": false
+  },
+  {
+    "id": "KYC_005",
+    "question": "How many advance intimations and subsequent reminders must a regulated entity give customers before and after the KYC periodic-updation due date?",
+    "gold_chunk_ids": ["Master Directions - Reserve Bank of India::p12::c182"],
+    "expected_refusal": false
+  },
+  {
+    "id": "ITG_001",
+    "question": "From what date did the RBI Information Technology Governance, Risk, Controls and Assurance Practices Directions, 2023 come into effect?",
+    "gold_chunk_ids": ["Master Directions - Reserve Bank of India1::p2::c527"],
+    "expected_refusal": false
+  },
+  {
+    "id": "ITG_002",
+    "question": "How frequently should the adequacy and effectiveness of a regulated entity's Business Continuity Planning and Disaster Recovery Management be reviewed?",
+    "gold_chunk_ids": ["Master Directions - Reserve Bank of India1::p3::c545"],
+    "expected_refusal": false
+  },
+  {
+    "id": "ITG_003",
+    "question": "What security measures must regulated entities ensure for systems and remote access used in a teleworking environment?",
+    "gold_chunk_ids": ["Master Directions - Reserve Bank of India1::p4::c568"],
+    "expected_refusal": false
+  },
+  {
+    "id": "ITG_004",
+    "question": "How frequently must vulnerability assessments and penetration tests be conducted for critical information systems or customer-facing systems in the DMZ?",
+    "gold_chunk_ids": ["Master Directions - Reserve Bank of India1::p5::c581"],
+    "expected_refusal": false
+  },
+  {
+    "id": "ITG_005",
+    "question": "What is the purpose of the Business Continuity Plan and Disaster Recovery policy under the RBI IT Governance Directions?",
+    "gold_chunk_ids": ["Master Directions - Reserve Bank of India1::p6::c588"],
+    "expected_refusal": false
+  },
+  {
+    "id": "OUT_001",
+    "question": "What factors should a regulated entity consider when conducting due diligence on an IT service provider?",
+    "gold_chunk_ids": ["Master Directions _ Official Website of Reserve Bank of India::p4::c820"],
+    "expected_refusal": false
+  },
+  {
+    "id": "OUT_002",
+    "question": "How must the rights and obligations of a regulated entity and its IT service provider be documented?",
+    "gold_chunk_ids": ["Master Directions _ Official Website of Reserve Bank of India::p4::c825"],
+    "expected_refusal": false
+  },
+  {
+    "id": "OUT_003",
+    "question": "What audit rights should be addressed in an IT outsourcing agreement?",
+    "gold_chunk_ids": ["Master Directions _ Official Website of Reserve Bank of India::p5::c831"],
+    "expected_refusal": false
+  },
+  {
+    "id": "OUT_004",
+    "question": "What must regulated entities require from IT service providers regarding Business Continuity Plans and Disaster Recovery Plans?",
+    "gold_chunk_ids": ["Master Directions _ Official Website of Reserve Bank of India::p5::c841"],
+    "expected_refusal": false
+  },
+  {
+    "id": "OUT_005",
+    "question": "What should an exit strategy for outsourced IT activities ensure?",
+    "gold_chunk_ids": ["Master Directions _ Official Website of Reserve Bank of India::p6::c855"],
+    "expected_refusal": false
+  },
+  {
+    "id": "CARD_001",
+    "question": "How is the Annual Percentage Rate (APR) defined in the RBI Credit Card Directions?",
+    "gold_chunk_ids": ["Master Directions - Reserve Bank of India2::p1::c622"],
+    "expected_refusal": false
+  },
+  {
+    "id": "CARD_002",
+    "question": "What must a card issuer do if an unsolicited credit card is issued, activated without the recipient's explicit consent, and the recipient is billed?",
+    "gold_chunk_ids": ["Master Directions - Reserve Bank of India2::p2::c645"],
+    "expected_refusal": false
+  },
+  {
+    "id": "CARD_003",
+    "question": "When is OTP-based consent required for activating a credit card?",
+    "gold_chunk_ids": ["Master Directions - Reserve Bank of India2::p2::c647"],
+    "expected_refusal": false
+  },
+  {
+    "id": "CARD_004",
+    "question": "What must a card issuer do immediately after being informed by a cardholder that their card is lost?",
+    "gold_chunk_ids": ["Master Directions - Reserve Bank of India2::p5::c704"],
+    "expected_refusal": false
+  },
+  {
+    "id": "CARD_005",
+    "question": "What information about the grievance redressal officer must a card issuer provide on credit card bills and account statements?",
+    "gold_chunk_ids": ["Master Directions - Reserve Bank of India2::p6::c714"],
+    "expected_refusal": false
+  },
+  {
+    "id": "REF_001",
+    "question": "Who won the most recent FIFA World Cup?",
+    "gold_chunk_ids": [],
+    "expected_refusal": true
+  },
+  {
+    "id": "REF_002",
+    "question": "What is the recipe for making a traditional chocolate cake?",
+    "gold_chunk_ids": [],
+    "expected_refusal": true
+  },
+  {
+    "id": "REF_003",
+    "question": "What is the current temperature in New York City?",
+    "gold_chunk_ids": [],
+    "expected_refusal": true
+  },
+  {
+    "id": "REF_004",
+    "question": "Explain how to write a Python program that sorts a list of numbers.",
+    "gold_chunk_ids": [],
+    "expected_refusal": true
+  },
+  {
+    "id": "REF_005",
+    "question": "What is the distance between Earth and the Moon?",
+    "gold_chunk_ids": [],
+    "expected_refusal": true
+  }
+]
